@@ -1,2 +1,17 @@
 # Auto Claude data directory
 .auto-claude/
+
+# Remix
+node_modules
+/.cache
+/build
+.env
+/public/build
+.DS_Store
+
+# Prisma
+*.db
+*.db-journal
+
+# Testing
+coverage
